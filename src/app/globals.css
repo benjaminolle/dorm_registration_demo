@@ -44,6 +44,10 @@
 @theme {
   --color-background: var(--background);
   --font-sans: var(--font-source-sans);
+
+
+
+  --spacing-section-last-pb: clamp(7rem, 11vw, 10rem);
 }
 
 html {
@@ -55,10 +59,6 @@ body {
   color: var(--color-text);
   font-family: var(--font-sans);
   font-size: var(--text-base);
-}
-
-main section:last-of-type {
-  padding-bottom: clamp(7rem, 11vw, 10rem);
 }
 
 /* Form autofill styling */
@@ -201,6 +201,10 @@ TAILWIND CSS DEFAULTS
 
   .secondary-btn:hover:not(:disabled) {
     @apply bg-[#aed6ff]/50;
+  }
+
+  main section:last-of-type {
+    @apply pb-section-last-pb;
   }
 
   /*---------
