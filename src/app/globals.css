@@ -45,9 +45,21 @@
   --color-background: var(--background);
   --font-sans: var(--font-source-sans);
 
-
+  --spacing-pxs: 2rem;
+  --spacing-psm: clamp(3rem, 4vw, 4rem);
+  --spacing-pmd: clamp(4rem, 5vw, 5rem);
+  --spacing-plg: clamp(5rem, 7vw, 7rem);
+  --spacing-pxl: clamp(7rem, 10vw, 9rem);
+  --spacing-pxxl: clamp(13rem, 15vw, 18rem);
 
   --spacing-section-last-pb: clamp(7rem, 11vw, 10rem);
+
+  --spacing-rlg: clamp(3rem, 4vw, 5rem);
+  --spacing-rmd: clamp(2rem, 3vw, 3rem);
+  --spacing-rxl: clamp(4rem, 8vw, 7rem);
+  --spacing-rxs: clamp(0.8rem, 2vw, 1rem);
+  --spacing-rsm: 2rem;
+  --spacing-rxxs: 0.8rem;
 }
 
 html {
